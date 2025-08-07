@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "805694950668",
+    "project_id": "mad-project-63e99",
+    "storage_bucket": "mad-project-63e99.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:805694950668:android:030fcf46bd303d7e914d29",
+        "android_client_info": {
+          "package_name": "com.example.madproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3Ztp-jnJI4xCLw8Nl9fMn5sHIzNllEHg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
